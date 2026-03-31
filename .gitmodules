@@ -1,0 +1,9 @@
+[submodule "parking-service"]
+	path = parking-service
+	url = https://github.com/ashanrupasingha/Booking_parking-service.git
+[submodule "user-service"]
+	path = user-service
+	url = https://github.com/ashanrupasingha/Booking_user-service.git
+[submodule "ticket-service"]
+	path = ticket-service
+	url = https://github.com/ashanrupasingha/Booking_ticket-service.git
